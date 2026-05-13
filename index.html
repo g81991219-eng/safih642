@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+    <title>بوابة استكشاف الفضاء</title>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body onload="welcomeAlert()"> <!-- دالة التنبيه عند تحميل الصفحة -->
+
+    <div class="menu" id="mymenu">
+        <ul>
+            <li><a href="#top">الرئيسية</a></li>
+            <li><a href="#mysteries">أسرار الكون</a></li>
+            <li><a href="#gallery">المعرض النجمي</a></li>
+            <li><a href="#about">عن الموقع</a></li>
+            <li><a href="contact.html">تواصل معي</a></li>
+        </ul>
+    </div>
+
+    <div class="main">
+        <h1>الكون: رحلة إلى اللانهاية وما بعدها</h1>
+        <p id="changeText">الفضاء ليس مجرد فراغ، بل هو موطن للنجوم والمجرات والحكايات التي لم تُروَ بعد.</p>
+        
+        <!-- زر تغيير النص -->
+        <button class="btn-action" onclick="changeContent()">اكتشف حقيقة مذهلة</button>
+
+        <h2 id="mysteries">عجائب الثقوب السوداء</h2>
+        <p>تعتبر الثقوب السوداء من أكثر الأجسام غموضاً في الفضاء. هي مناطق ذات جاذبية هائلة لدرجة أن الضوء نفسه لا يستطيع الهروب منها.</p>
+        
+        <h2>المستقبل بين النجوم</h2>
+        <p>لم يعد استعمار المريخ مجرد خيال علمي، بل أصبح هدفاً تسعى إليه وكالات الفضاء الكبرى لضمان بقاء البشرية واستكشاف موارد جديدة بعيداً عن كوكبنا الأم.</p>
+    </div>
+
+    <div class="photos">
+        <h2 id="gallery">معرض الصور الكونيا</h2>
+        <!-- استبدل مسارات الصور بصور فضاء حقيقية -->
+        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=300" alt="Galaxy">
+        <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=300" alt="Satellite">
+        <img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=300" alt="Nebula">
+    </div>
+
+    <div class="thefooter">
+        <h2 id="about">كلمة ختامية</h2>
+        <p>في ختام رحلتنا بين النجوم، ندرك أننا نعيش في كوكب صغير وسط محيط شاسع من الأسرار. نأمل أن يكون هذا الموقع نافذة تزيد من شغفكم لاستكشاف المجهول وتقدير عظمة هذا الكون.</p>
+        
+        <h2>روابط فضائية</h2>
+        <ul>
+            <li><a href="https://www.nasa.gov/" target="_blank">وكالة ناسا (NASA)</a></li>
+            <li><a href="https://www.esa.int/" target="_blank">وكالة الفضاء الأوروبية (ESA)</a></li>
+        </ul>
+    </div>
+
+    <script>
+        // دالة التنبيه (Alert)
+        function welcomeAlert() {
+            alert("مرحباً بك في رحلتك الاستكشافية للفضاء!");
+        }
+
+        // دالة تغيير النص عند الضغط على الزر
+        function changeContent() {
+            document.getElementById("changeText").innerHTML = "هل تعلم؟ اليوم الواحد على كوكب الزهرة أطول من سنة كاملة على الأرض!";
+            document.getElementById("changeText").style.color = "#ffcc00";
+        }
+    </script>
+</body>
+</html>

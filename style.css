@@ -1,0 +1,87 @@
+body {
+    background-color: #0b0d17; /* لون أسود فضائي */
+    color: #e0e0e0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.main h1, h2 {
+    color: #00d2ff; /* لون أزرق سماوي */
+}
+
+.btn-action {
+    background-color: #00d2ff;
+    color: #0b0d17;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-action:hover {
+    background-color: #008eb0;
+}
+
+.photos img {
+    border: 2px solid #00d2ff;
+    margin: 10px;
+    transition: transform 0.3s;
+}
+
+.photos img:hover {
+    transform: scale(1.1);
+}
+/* تنسيق شريط القائمة العلوي */
+.menu {
+    background-color: #16213e; /* لون كحلي غامق */
+    padding: 15px 0;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.menu ul {
+    list-style-type: none; /* إزالة النقاط */
+    margin: 0;
+    padding: 0;
+}
+
+.menu ul li {
+    display: inline-block; /* جعل القائمة أفقية */
+    margin: 0 20px;
+}
+
+.menu ul li a {
+    color: #00d2ff; /* لون النص أزرق سماوي */
+    text-decoration: none; /* إزالة الخط تحت الرابط */
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.menu ul li a:hover {
+    color: #fff;
+    text-shadow: 0 0 10px #00d2ff; /* توهج عند مرور الماوس */
+}
+.thefooter ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.thefooter ul li {
+    margin: 10px 0;
+}
+
+.thefooter ul li a {
+    color: #e0e0e0;
+    text-decoration: none;
+    border-right: 3px solid #00d2ff; /* إضافة خط صغير بجانب الرابط */
+    padding-right: 10px;
+    transition: 0.3s;
+}
+
+.thefooter ul li a:hover {
+    padding-right: 20px; /* حركة بسيطة عند المرور */
+    color: #00d2ff;
+}
